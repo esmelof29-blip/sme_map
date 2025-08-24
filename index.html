@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Mapa Mental: Delito de Piratería de Software</title>
+<style>
+/* Estilos para el cuerpo y el mapa mental */
+body {
+  background-color: #000;
+  color: #fff;
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+/* Sobreescribiendo estilos de Markmap para fondo oscuro y texto blanco */
+.markmap-dark {
+  background-color: #27272a;
+  color: white;
+}
+.markmap-box {
+  background-color: #000;
+  color: #fff;
+}
+.markmap-node text, .markmap-toolbar a {
+  color: #fff;
+}
+.markmap-link {
+  stroke: #4a4a4a;
+}
+.markmap-link:hover {
+  stroke: #666;
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/index.js"></script>
+<script>
+  (() => {
+    setTimeout(() => {
+      const { markmap: S, mm: Q } = window,
+        $ = new S.Toolbar();
+      $.attach(Q);
+      const I = $.render();
+      I.setAttribute("style", "position:absolute;bottom:20px;right:20px");
+      document.body.append(I);
+    });
+  })();
+</script>
+<script>
+  ((l, U, M, R) => {
+    const N = l();
+    window.mm = N.Markmap.create("svg#mindmap", (U || N.deriveOptions)(R), M),
+    window.matchMedia("(prefers-color-scheme: dark)").matches && document.documentElement.classList.add("markmap-dark");
+  })(() => window.markmap, null, {
+    "content": "Delito de Piratería de Software",
+    "children": [{
+      "content": "Caso",
+      "children": [{
+        "content": "Un desarrollador de software en México crea una aplicación de contabilidad. Un competidor reproduce y distribuye copias no autorizadas a menor precio, alterando el código y eliminando las medidas de protección.",
+        "children": [],
+        "payload": {
+          "tag": "h3",
+          "lines": "8,9"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "6,7"
+      }
+    }, {
+      "content": "2. Categoría Legal",
+      "children": [{
+        "content": "\n<p data-lines=\"18,19\"><strong>Identificación: Propiedad Intelectual.</strong></p>",
+        "children": [{
+          "content": "1. El delito se centra en la reproducción de una obra creativa (el código fuente y la interfaz de usuario del software).",
+          "children": [],
+          "payload": {
+            "tag": "li",
+            "lines": "20,21",
+            "listIndex": 1
+          }
+        }, {
+          "content": "2. La ley protege la expresión de la idea, no la invención técnica subyacente.",
+          "children": [],
+          "payload": {
+            "tag": "li",
+            "lines": "21,23",
+            "listIndex": 2
+          }
+        }],
+        "payload": {
+          "tag": "li",
+          "lines": "18,23"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "13,14"
+      }
+    }, {
+      "content": "3 Principios de Protección de Software",
+      "children": [{
+        "content": "Derechos de Autor",
+        "children": [{
+          "content": "<pre data-lines=\"25,26\"><code>   La protección del código fuente y del código objeto del software se genera de forma automática al momento de su creación.\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "25,26"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "24,25"
+        }
+      }, {
+        "content": "<img src=\"https://i.pinimg.com/736x/ea/cd/e0/eacde02102c3d1554a16ff266c459a81.jpg\" alt>",
+        "children": [],
+        "payload": {
+          "tag": "img",
+          "lines": "28,29"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "23,24"
+      }
+    }, {
+      "content": "Base Legal",
+      "children": [{
+        "content": "Ley Federal del Derecho de Autor (LFDA).",
+        "children": [{
+          "content": "<pre data-lines=\"34,36\"><code> Licencias: El competidor viola los términos de las licencias de uso que la empresa original otorga a sus clientes.\n  La eliminación de las protecciones forma parte de la infracción.\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "34,36"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "33,34"
+        }
+      }, {
+        "content": "Contratos",
+        "children": [{
+          "content": "<pre data-lines=\"39,40\"><code>laborales de los desarrolladores originales probablemente incluían cláusulas de no divulgación y cesión de derechos.\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "39,40"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "38,39"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "32,33"
+      }
+    }, {
+      "content": "<img src=\"https://i.pinimg.com/736x/d8/2a/39/d82a3981bb306057c5bcda5b45b76065.jpg\" alt>",
+      "children": [],
+      "payload": {
+        "tag": "img",
+        "lines": "44,45"
+      }
+    }, {
+      "content": "4 Utilidad de una Patente",
+      "children": [{
+        "content": "No es útil para este tipo de delito.",
+        "children": [{
+          "content": "<pre data-lines=\"50,51\"><code>  El delito cometido es la copia del código, que es una infracción de derechos de autor, no de una patente.\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "50,51"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "49,50"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "47,48"
+      }
+    }, {
+      "content": "5. Consecuencias Jurídicas y Penalización",
+      "children": [{
+        "content": "Infracción a Derechos de Autor",
+        "children": [{
+          "content": "<pre data-lines=\"55,56\"><code>  Artículo 231 de la LFDA\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "55,56"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "54,55"
+        }
+      }, {
+        "content": "Penalización",
+        "children": [{
+          "content": "<pre data-lines=\"58,59\"><code>  Sanciones administrativas y demandas civiles por daños\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "58,59"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "57,58"
+        }
+      }, {
+        "content": "Delito de Piratería",
+        "children": [{
+          "content": "<pre data-lines=\"61,62\"><code> Artículo 424 del Código Penal Federal (CPF)\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "h3",
+            "lines": "60,61"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "60,61"
+        }
+      }, {
+        "content": "Penalización",
+        "children": [{
+          "content": "<pre data-lines=\"63,64\"><code>  Prisión de tres a diez años y multa\n</code></pre>",
+          "children": [],
+          "payload": {
+            "tag": "pre",
+            "lines": "62,63"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "62,63"
+        }
+      }, {
+        "content": "Demandas Civiles",
+        "children": [{
+          "content": "<img src=\"https://i.pinimg.com/1200x/f3/06/34/f306346141f07c46d04b80c01c8e211c.jpg\" alt>",
+          "children": [],
+          "payload": {
+            "tag": "img",
+            "lines": "68,69"
+          }
+        }],
+        "payload": {
+          "tag": "h3",
+          "lines": "64,65"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "52,53"
+      }
+    }, {
+      "content": "Fuentes Consultadas",
+      "children": [{
+        "content": "Congreso de la Unión. (2024). Ley Federal del Derecho de Autor. Diario Oficial de la Federación. Recuperado de https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+        "children": [],
+        "payload": {
+          "tag": "h3",
+          "lines": "71,72"
+        }
+      }, {
+        "content": "Congreso de la Unión. (2024). Código Penal Federal. Diario Oficial de la Federación. Recuperado de https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
+        "children": [],
+        "payload": {
+          "tag": "h3",
+          "lines": "72,73"
+        }
+      }, {
+        "content": "Organización Mundial de la Propiedad Intelectual (OMPI). (s.f.). Derecho de autor. Recuperado de https://www.wipo.int/copyright/es/",
+        "children": [],
+        "payload": {
+          "tag": "h3",
+          "lines": "73,74"
+        }
+      }],
+      "payload": {
+        "tag": "h2",
+        "lines": "70,71"
+      }
+    }]
+  });
+</script>
+</body>
+</html>
